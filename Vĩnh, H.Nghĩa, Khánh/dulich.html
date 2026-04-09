@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <meta charset="UTF-8">
+    <title>Du lịch Lạng Sơn</title>
+
+    <style>
+      body {font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.7;
+    background-color: #f5f5f7;
+    background-image: radial-gradient(rgba(0, 0, 0, 0.05) 1px,transparent );
+    background-size: 30px 30px;}
+
+header {background: linear-gradient(135deg, #1f4037, #2e7d32);
+    color: white;
+    text-align: center;
+    padding: 30px 20px;}
+
+.content {max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);}
+
+h1 {margin-bottom: 10px;}
+
+h2 {color: #1f4037;
+    margin-top: 30px;}
+
+p {color: #333;}
+
+img {width: 100%;
+    max-width: 500px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;}
+
+footer {background-color: #1f4037;
+    color: #eee;
+    text-align: center;p {
+    color: #FFFFFF;}
+    padding: 15px;
+    font-size: 14px;}
+
+    </style>
+</head>
+
+<body>
+    <div class="qr-box" id="qrBox">
+    <span class="close-btn" onclick="closeQR()">×</span>
+    <p>Quét mã tại đây để hỏi bất cứ điều gì ở Lạng Sơn</p>
+    <img src="qr.jpg" alt="QR Code">
+    <style>
+        .qr-box {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    background: white;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    text-align: center;
+    width: 160px;
+    z-index: 999;
+}
+
+.qr-box p {
+    font-size: 12px;
+    margin: 5px 0;
+    color: #7a0c0c;
+    font-weight: bold;
+}
+
+.qr-box img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* Nút X */
+.close-btn {
+    position: absolute;
+    top: 5px;
+    right: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    color: #999;
+}
+
+.close-btn:hover {
+    color: red;
+}
+    </style>
+    <script>
+function closeQR() {
+    document.getElementById("qrBox").style.display = "none";
+}
+</script>
+</div>
+
+
+   
+    <header>
+        <h1>Du lịch Lạng Sơn</h1>
+<p style="color: white;">Văn hoá đặc sắc ở Lạng Sơn</p>
+    </header>
+    <div class="content">
+
+    <h2>1. Giới thiệu du lịch Lạng Sơn</h2>
+    <p>
+        Lạng Sơn là tỉnh miền núi phía Bắc Việt Nam, nổi tiếng với cảnh quan thiên nhiên hùng vĩ và nhiều di tích lịch sử lâu đời. 
+        Nơi đây không chỉ thu hút du khách bởi vẻ đẹp núi rừng mà còn bởi nền văn hóa đa dạng của các dân tộc Tày, Nùng.
+    </p>
+
+    <img src="dulich.jpg" alt="Du lịch Lạng Sơn">
+
+    <h2>2. Những địa điểm du lịch nổi bật</h2>
+
+    <p><b>Núi Mẫu Sơn:</b> 
+        Là điểm du lịch nổi tiếng với khí hậu mát mẻ quanh năm, thậm chí có tuyết vào mùa đông. 
+        Đây là nơi lý tưởng để nghỉ dưỡng và ngắm cảnh núi non hùng vĩ.
+        <img src="mauson.jpg" alt="Du lịch Lạng Sơn">
+    </p>
+
+    <p><b>Động Tam Thanh:</b> 
+        Là hang động tự nhiên nằm trong lòng núi, nổi bật với những khối thạch nhũ kỳ ảo và không gian linh thiêng.
+        <img src="tamthanh.jpg" alt="Du lịch Lạng Sơn">
+    </p>
+
+    <p><b>Núi Tô Thị:</b> 
+        Gắn liền với truyền thuyết người vợ chờ chồng hóa đá, là biểu tượng của lòng chung thủy trong văn hóa dân gian Việt Nam.
+        <img src="tothi.jpg" alt="Du lịch Lạng Sơn">
+    </p>
+
+    <p><b>Ải Chi Lăng:</b> 
+        Là di tích lịch sử nổi tiếng, nơi ghi dấu nhiều chiến công chống giặc ngoại xâm của dân tộc Việt Nam.
+        <img src="ai.jpg" alt="Du lịch Lạng Sơn">
+    </p>
+
+    <p><b>Chợ Đông Kinh:</b> 
+        Là khu chợ sầm uất, nơi du khách có thể mua sắm đặc sản và hàng hóa vùng biên giới.
+        <img src="dongkinh.jpg" alt="Du lịch Lạng Sơn">
+    </p>
+
+    <h2>3. Ý nghĩa và giá trị</h2>
+    <p>
+        Du lịch Lạng Sơn không chỉ mang lại trải nghiệm về cảnh đẹp thiên nhiên mà còn giúp du khách hiểu thêm về lịch sử, văn hóa và con người nơi đây. 
+        Những địa danh nổi tiếng góp phần quảng bá hình ảnh Lạng Sơn đến với bạn bè trong và ngoài nước.
+    </p>
+
+</div>
+
+   
+    <footer>
+        <p>© 2026 | Du lịch Lạng Sơn</p>
+    </footer>
+
+</body>
+</html>

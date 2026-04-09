@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <meta charset="UTF-8">
+    <title>Ẩm Thực Lạng Sơn</title>
+    <style>
+       body {font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+            background-color: #fff7ed;}
+
+        header {background: linear-gradient(135deg, #92400e, #ea580c);
+            color: white;
+            text-align: center;
+            padding: 35px 20px;}
+
+        .content {max-width: 900px;
+            margin: 30px auto;
+            padding: 30px;
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 12px 35px rgba(0,0,0,0.12);}
+
+        h1 {margin-bottom: 10px;}
+
+        h2 { color: #9a3412;
+            margin-top: 30px;
+            border-left: 6px solid #f97316;
+            padding-left: 10px;}
+
+        p {color: #3f3f3f;}
+
+        img { width: 100%;
+            max-width: 500px;
+            display: block;
+            margin: 20px auto;
+            border-radius: 14px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.15);}
+
+        footer {background-color: #92400e;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            font-size: 14px;}
+
+        footer p {color: #ffffff;
+            margin: 0;}
+    </style>
+</head>
+
+<body>
+    <div class="qr-box" id="qrBox">
+    <span class="close-btn" onclick="closeQR()">×</span>
+    <p>Quét mã tại đây để hỏi bất cứ điều gì ở Lạng Sơn</p>
+    <img src="qr.jpg" alt="QR Code">
+    <style>
+        .qr-box {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    background: white;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    text-align: center;
+    width: 160px;
+    z-index: 999;
+}
+
+.qr-box p {
+    font-size: 12px;
+    margin: 5px 0;
+    color: #7a0c0c;
+    font-weight: bold;
+}
+
+.qr-box img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* Nút X */
+.close-btn {
+    position: absolute;
+    top: 5px;
+    right: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    color: #999;
+}
+
+.close-btn:hover {
+    color: red;
+}
+    </style>
+    <script>
+function closeQR() {
+    document.getElementById("qrBox").style.display = "none";
+}
+</script>
+</div>
+    <header>
+        <h1>Ẩm Thực Lạng Sơn</h1>
+       <p style="color: white;">Tinh hoa ẩm thực vùng Đông Bắc</p>
+    </header>
+
+
+    <div class="content">
+
+    <h2>1. Giới thiệu ẩm thực Lạng Sơn</h2>
+    <p>
+        Ẩm thực Lạng Sơn mang đậm hương vị núi rừng Đông Bắc với những món ăn độc đáo, đậm đà và giàu bản sắc dân tộc. 
+        Các món ăn nơi đây thường sử dụng nguyên liệu tự nhiên như lá mắc mật, gia vị truyền thống và cách chế biến công phu.
+    </p>
+
+    <img src="amthuc.jpg" alt="Ẩm thực Lạng Sơn">
+
+    <h2>2. Những món ăn đặc sản nổi bật</h2>
+
+    <p><b>Lợn quay Lạng Sơn:</b> 
+        Đây là món ăn nổi tiếng nhất của xứ Lạng. Lợn được tẩm ướp với lá mắc mật và gia vị đặc trưng, quay trên than hoa đến khi da giòn rụm, thịt mềm và thơm.
+            <img src="lonquay.jpg" alt="Ẩm thực Lạng Sơn">
+    </p>
+
+    <p><b>Vịt quay lá mắc mật:</b> 
+        Món vịt quay có hương thơm đặc biệt từ lá mắc mật, thịt vịt béo ngậy, lớp da vàng óng hấp dẫn, là món ăn được nhiều du khách yêu thích.
+            <img src="vitquay.jpg" alt="Ẩm thực Lạng Sơn">
+    </p>
+
+    <p><b>Khâu nhục:</b> 
+        Là món ăn truyền thống của người Tày, Nùng, được chế biến từ thịt ba chỉ hấp cách thủy trong thời gian dài với nhiều gia vị, tạo nên hương vị béo ngậy và mềm tan.
+            <img src="khaunhuc.jpg" alt="Ẩm thực Lạng Sơn">
+    </p>
+
+    <p><b>Bánh cuốn trứng:</b> 
+        Khác với bánh cuốn thông thường, bánh cuốn Lạng Sơn ăn kèm với trứng và nước dùng nóng, tạo nên hương vị rất riêng.
+            <img src="bc.jpg" alt="Ẩm thực Lạng Sơn">
+    </p>
+
+    <p><b>Phở chua:</b> 
+        Món ăn độc đáo với vị chua ngọt hài hòa, kết hợp giữa bánh phở, thịt quay, lạc rang và rau sống. 
+           <img src="phochua.jpg" alt="Ẩm thực Lạng Sơn">
+    </p>
+
+    <h2>3. Ý nghĩa văn hoá</h2>
+    <p>
+        Ẩm thực Lạng Sơn không chỉ là những món ăn ngon mà còn thể hiện nét văn hóa đặc trưng của các dân tộc nơi đây. 
+        Trong các dịp lễ hội, cưới hỏi hay ngày Tết, những món ăn truyền thống luôn hiện diện trên mâm cỗ, tượng trưng cho sự sum vầy, ấm no và hạnh phúc.
+    </p>
+
+</div>
+    <footer>
+        <p>© 2026 | Ẩm thực ngon nhất Lạng Sơn</p>
+    </footer>
+
+
+</body>
+</html>

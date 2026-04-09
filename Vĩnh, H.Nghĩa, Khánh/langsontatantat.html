@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Văn Hoá Lạng Sơn</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            line-height: 1.7;
+            background-color: #fff3e6;
+        }
+
+        header {
+            background-color: #7a0c0c;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        header img {
+            vertical-align: middle;
+        }
+
+        header h1 {
+            margin: 10px 0 5px;
+        }
+
+        nav {
+            background-color: #a4161a;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 18px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .festival {
+            background: white;
+            margin-bottom: 30px;
+            padding: 25px;
+            border-radius: 14px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+        }
+
+        .festival h2 {
+            color: #7a0c0c;
+        }
+
+        .festival img {
+            width: 100%;
+            max-width: 500px;
+            display: block;
+            margin: 15px auto;
+            border-radius: 12px;
+        }
+
+        footer {
+            background-color: #d4af37;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+   <div class="qr-box" id="qrBox">
+    <span class="close-btn" onclick="closeQR()">×</span>
+    <p>Quét mã tại đây để hỏi bất cứ điều gì ở Lạng Sơn</p>
+    <img src="qr.jpg" alt="QR Code">
+    <style>
+        .qr-box {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    background: white;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    text-align: center;
+    width: 160px;
+    z-index: 999;
+}
+
+.qr-box p {
+    font-size: 12px;
+    margin: 5px 0;
+    color: #7a0c0c;
+    font-weight: bold;
+}
+
+.qr-box img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* Nút X */
+.close-btn {
+    position: absolute;
+    top: 5px;
+    right: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    color: #999;
+}
+
+.close-btn:hover {
+    color: red;
+}
+    </style>
+    <script>
+function closeQR() {
+    document.getElementById("qrBox").style.display = "none";
+}
+</script>
+</div>
+
+
+<header>
+    <img src="logo.jpg" width="120">
+    <h1>Tất Tần Tật Về Lạng Sơn </h1>
+    <p>Vẻ đẹp vùng biên giới Đông Bắc</p>
+</header>
+
+<nav>
+    <a href="thức%20ăn.html" target="_blank">Ẩm thực</a>
+    <a href="lehoi.html" target="_blank">Lễ hội</a>
+    <a href="dulich.html" target="_blank">Du lịch</a>
+</nav>
+
+<div class="container">
+
+    <!-- ẨM THỰC -->
+    <div class="festival" id="amthuc">
+        <h2>Ẩm Thực Lạng Sơn</h2>
+        <img src="vinhchotim.jpg">
+        <p>
+            Lợn quay là món ăn truyền thống và mang nhiều nét đặc trưng của tỉnh Lạng Sơn. Đồng bào các dân tộc Tày, Nùng coi lợn quay là lễ vật không thể thiếu trong các dịp cưới hỏi và lễ hội. 
+            Thịt lợn được quay nguyên con, da giòn, thơm phức, thường được bọc lá chuối để dâng lễ gia tiên.
+        </p>
+        <p>
+            Ngoài ra, Lạng Sơn còn nổi tiếng với vịt quay lá mắc mật, khâu nhục và nhiều món ăn đậm đà hương vị núi rừng.
+        </p>
+    </div>
+
+    <!-- LỄ HỘI -->
+    <div class="festival" id="lehoi">
+        <h2>Lễ Hội Đền Kỳ Cùng – Tả Phủ</h2>
+        <img src="khanhchotim.jpg">
+        <p>
+            Đây là một trong những lễ hội lớn và đặc sắc nhất tại Lạng Sơn, thường diễn ra vào tháng Giêng âm lịch. 
+            Lễ hội nhằm tưởng nhớ các vị anh hùng có công với đất nước, đồng thời là dịp để người dân cầu may mắn, tài lộc.
+        </p>
+        <p>
+            Lễ hội thu hút đông đảo du khách với các hoạt động như rước kiệu, múa lân, hát then và nhiều trò chơi dân gian.
+        </p>
+    </div>
+
+    <!-- HÁT THEN -->
+    <div class="festival">
+        <h2>Hát Then Xứ Lạng</h2>
+        <img src="hatthen.jpg">
+        <p>
+            Hát Then là loại hình nghệ thuật dân gian đặc sắc của người Tày, Nùng. 
+            Đây là sự kết hợp giữa âm nhạc, múa và tín ngưỡng dân gian, thường được biểu diễn trong các nghi lễ truyền thống.
+        </p>
+        <p>
+            Âm thanh đàn tính hòa cùng lời hát tạo nên nét đẹp văn hóa độc đáo, đã được công nhận là di sản văn hóa phi vật thể.
+        </p>
+    </div>
+
+    <!-- DU LỊCH -->
+    <div class="festival" id="dulich">
+        <h2>Địa Điểm Du Lịch Nổi Bật</h2>
+        <img src="dulich.jpg">
+        <p>
+            Lạng Sơn sở hữu nhiều danh lam thắng cảnh nổi tiếng như núi Mẫu Sơn, động Tam Thanh, núi Tô Thị, ải Chi Lăng và chợ Đông Kinh.
+        </p>
+        <p>
+            Những địa điểm này không chỉ đẹp về cảnh quan mà còn mang giá trị lịch sử và văn hóa sâu sắc, thu hút du khách trong và ngoài nước.
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 | Trang web văn hoá Lạng Sơn</p>
+   
+</footer>
+
+</body>
+</html>
